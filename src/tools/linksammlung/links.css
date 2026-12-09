@@ -1,0 +1,28 @@
+
+.link-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.8rem, 2vw, 1.25rem); }
+.link-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-content: start;
+  align-items: start;
+  gap: .65rem;
+  min-height: 185px;
+  text-decoration: none;
+  transition: transform 180ms var(--spring), border-color 160ms ease;
+}
+.link-card:hover { border-color: var(--accent); }
+.link-emoji {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 17px;
+  background: var(--tint);
+  font-size: 1.9rem;
+  margin-bottom: .2rem;
+}
+.link-arrow { color: var(--accent); margin: .3rem; }
+.link-card h2, .link-card p { grid-column: 1 / -1; overflow-wrap: anywhere; }
+.link-card p { color: var(--muted); font-size: clamp(.92rem, 1.4vw, 1.13rem); }
+@media (max-width: 920px) { .link-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .link-grid { grid-template-columns: 1fr; } }

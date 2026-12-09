@@ -1,0 +1,26 @@
+[
+  {
+    "titel": "Die Maus",
+    "emoji": "🐭",
+    "beschreibung": "Sachgeschichten zum gemeinsamen Entdecken.",
+    "url": "https://www.wdrmaus.de/"
+  },
+  {
+    "titel": "Wissen macht Ah!",
+    "emoji": "💡",
+    "beschreibung": "Kuriose Fragen und spannende Experimente.",
+    "url": "https://www.ardmediathek.de/wissen-macht-ah"
+  },
+  {
+    "titel": "HanisauLand",
+    "emoji": "🗺️",
+    "beschreibung": "Politik und Zusammenleben einfach erklärt.",
+    "url": "https://www.hanisauland.de/"
+  },
+  {
+    "titel": "Seitenstark",
+    "emoji": "⭐",
+    "beschreibung": "Kinderseiten zu vielen Unterrichtsthemen entdecken.",
+    "url": "https://seitenstark.de/"
+  }
+]

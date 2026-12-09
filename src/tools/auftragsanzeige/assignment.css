@@ -1,0 +1,98 @@
+
+.assignment-layout { display: grid; grid-template-columns: minmax(340px, .9fr) minmax(0, 1fr); align-items: start; gap: clamp(.85rem, 2vw, 1.35rem); }
+.assignment-form textarea { min-height: 8rem; }
+.social-options { display: grid; gap: .45rem; min-width: 0; margin: 0; padding: 0; border: 0; }
+.social-options legend { margin-bottom: .45rem; font-size: .925rem; font-weight: 600; }
+.social-options > div { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .45rem; }
+.social-option {
+  position: relative;
+  min-height: 66px;
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-input);
+  background: var(--surface-alt);
+  padding: .5rem .3rem;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: .3rem;
+  cursor: pointer;
+  text-align: center;
+  font-size: clamp(.71rem, 1.15vw, .89rem);
+  font-weight: 600;
+  transition: transform 180ms var(--spring), border-color 150ms ease;
+}
+.social-option:has(input:checked) { background: var(--tint); color: var(--accent); border-color: var(--accent); }
+.social-option:has(input:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+.social-option input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+@media (hover: hover) { .social-option:hover { border-color: var(--accent); transform: translateY(-2px); } }
+.social-option:active { transform: translateY(1px); }
+@media (prefers-reduced-motion: reduce) { .social-option:hover, .social-option:active { transform: none; } }
+
+.assignment-preview { min-width: 0; display: grid; gap: .75rem; }
+.assignment-preview > h2 { font-size: 1.2rem; color: var(--muted); margin: .15rem 0 0 .25rem; }
+.assignment-card { min-width: 0; min-height: 0; }
+.assignment-preview .assignment-card { min-height: 290px; }
+.assignment-top { display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-width: 0; }
+.social-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .55rem;
+  border-radius: var(--radius-pill);
+  background: var(--tint);
+  color: var(--accent);
+  padding: .45em .75em;
+  font-family: var(--display);
+  font-weight: 620;
+  line-height: 1.15;
+}
+.assignment-title { overflow-wrap: anywhere; font-weight: 650; letter-spacing: -.025em; }
+.assignment-body { position: relative; min-height: 0; min-width: 0; }
+.assignment-text { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.23; }
+.assignment-preview .assignment-title { margin-top: .9rem; font-size: clamp(1.75rem, 3.8vw, 3rem); }
+.assignment-preview .assignment-body { margin-top: .65rem; }
+.assignment-preview .assignment-text {
+  font-size: clamp(1.1rem, 2.2vw, 1.65rem);
+  display: -webkit-box;
+  -webkit-line-clamp: 10;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.assignment-projection { grid-template-rows: minmax(0, 1fr) 49px; gap: .45rem; }
+.assignment-projection .assignment-card {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(.55rem, 1.65dvh, 1.4rem);
+  padding: clamp(.9rem, min(4vw, 5dvh), 4.5rem);
+}
+.assignment-projection .assignment-top { flex: none; min-height: 44px; }
+.assignment-projection .social-badge { font-size: clamp(1.1rem, min(2.7vw, 4dvh), 2.25rem); }
+.assignment-projection .assignment-title {
+  flex: none;
+  font-size: clamp(1.55rem, min(5.5vw, 7.5dvh), 5.5rem);
+  line-height: 1.08;
+}
+.assignment-projection .assignment-body { flex: 1; }
+.assignment-projection .assignment-text {
+  font-size: clamp(1.5rem, min(4.2vw, 5.4dvh), 4.4rem);
+  color: var(--ink);
+  font-weight: 510;
+}
+.assignment-measure {
+  position: absolute;
+  visibility: hidden;
+  inset: 0 0 auto;
+  pointer-events: none;
+}
+.timer-pill { background: var(--coral-bg); color: var(--coral); font-size: clamp(.925rem, 1.7vw, 1.35rem); }
+.projection-footer { display: flex; align-items: center; justify-content: center; gap: .65rem; min-width: 0; }
+
+@media (max-width: 760px) {
+  .assignment-layout { grid-template-columns: 1fr; }
+  .social-option { font-size: .85rem; }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .assignment-projection .assignment-card { padding: .75rem 1rem; gap: .45rem; }
+  .assignment-projection .assignment-title { font-size: 1.75rem; }
+}
