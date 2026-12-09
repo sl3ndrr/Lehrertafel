@@ -68,3 +68,7 @@ Wähle im Repository unter [Settings → Pages](https://github.com/sl3ndrr/Lehre
 3. Halte den Zustand in der Modulfunktion. Die Shell ruft sie beim ersten Öffnen auf und behält die Ansicht beim Werkzeugwechsel im Speicher. Wiederverwendbare Schaltflächen, Dialoge und Seitensteuerungen liegen unter `src/shared/ui/`, die Gestaltungsvorgaben unter `src/shared/styles/`.
 
 Outfit und Inter werden über Fontsource unter der SIL Open Font License mitgeliefert. Die Lizenztexte liegen unter [public/licenses](public/licenses/).
+
+## Mitwirkende
+
+Die erste Version von Tafelzeit wurde mit [OpenAI Codex](https://github.com/codex) umgesetzt.
